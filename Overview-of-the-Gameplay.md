@@ -3,7 +3,7 @@ Welcome to the SpaceBattle3 wiki! <br>
 A very short description of the story, target platform, visual style and audio style<br>
 
 **Story** <br>
-The purple and green aliens have been at war for millennia. Over time, the conflict between them has increased dramatically. You, as the general of the commanding fleet must position your ships for the final battle against your enemy.
+The purple and green have been at war for millennia. Over time, the conflict between them has increased dramatically. You, as the general of the commanding fleet must position your ships for the final battle against your enemy.
 
 **Platform** <br>
 SpaceBattle3 should be able to be played on both mobile and PC browsers.
