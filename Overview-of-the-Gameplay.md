@@ -8,5 +8,6 @@ A long time ago, in a galaxy far far away
 Able to be played on both mobile and PC browsers.
 
 **Visual Style** <br>
+2D Top-down, grid-based
 
 **Audio Style** <br>
