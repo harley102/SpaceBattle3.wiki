@@ -1,7 +1,7 @@
 Welcome to the SpaceBattle3 wiki!
 
 Contents:
-1. Team and Title Details
+1. Team and Title Details <br>
 Note who is in your team and the title of the game.
 2. Overview of the gameplay
 A very short description of the story, target platform, visual style and audio style.
