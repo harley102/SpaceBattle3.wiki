@@ -1,7 +1,7 @@
 Members:
-Edric Loh - 102565381\n
-Jordan Richards - 102560865\n
-Harley Wood - 102584357\n
-Herbert Henkel - 102568830\n
+Edric Loh - 102565381<br>
+Jordan Richards - 102560865<br>
+Harley Wood - 102584357<br>
+Herbert Henkel - 102568830<br>
 
 Title: Space Battle 3
