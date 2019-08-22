@@ -1,6 +1,6 @@
 Welcome to the SpaceBattle3 wiki!
 
-Contents:
+**Contents:**
 1. [**Team and Title Details**](https://github.com/harley102/SpaceBattle3/wiki/Team-and-Game-Title-Details) <br>
 Note who is in your team and the title of the game.
 2. [**Overview of the gameplay**](https://github.com/harley102/SpaceBattle3/wiki/Gameplay-Overview) <br>
