@@ -17,6 +17,26 @@ SpaceCraft
     <th>SpaceCraft</th>
     <th> No. </th>
   </tr>
+  <tr>
+    <td>Minion</td>
+    <td>3</td>
+  </tr>
+  <tr>
+    <td>Karen</td>
+    <td>2</td>
+  </tr>
+  <tr>
+    <td>T-Spin</td>
+    <td>2</td>
+  </tr>
+  <tr>
+    <td>Minion</td>
+    <td>2</td>
+  </tr>
+  <tr>
+    <td>Minion</td>
+    <td>3</td>
+  </tr>
 </table>
 
 
