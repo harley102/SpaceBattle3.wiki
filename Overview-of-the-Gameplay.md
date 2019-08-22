@@ -9,7 +9,7 @@ The purple and green have been at war for millennia. Over time, the conflict bet
 SpaceBattle3 should be able to be played on both mobile and PC browsers.
 
 **Visual Style** <br>
-2D Top-down, grid-based, 2-player multiplayer game.
+2D Top-down, grid-based game.
 
 **Audio Style** <br>
 8-bit futuristic retro style.
