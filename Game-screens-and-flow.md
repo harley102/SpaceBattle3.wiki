@@ -8,5 +8,3 @@ The game screens are:<br>
 <li>Game Over screen</li>
 <li>High Score screen</li>
 </ul>
-Screen flows<br>
-Splash Screen
