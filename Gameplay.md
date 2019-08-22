@@ -30,12 +30,12 @@ SpaceCraft
     <td>2</td>
   </tr>
   <tr>
-    <td>Minion</td>
-    <td>2</td>
+    <td>GalaꝄtica</td>
+    <td>1</td>
   </tr>
   <tr>
-    <td>Minion</td>
-    <td>3</td>
+    <td>O.K</td>
+    <td>1</td>
   </tr>
 </table>
 
