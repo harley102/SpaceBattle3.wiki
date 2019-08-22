@@ -10,3 +10,12 @@ The ships are:
 <li>GalaꝄtica (size 6)</li>
 <li>O.K (size 8)</li>
 </ul>
+
+Corresponding Death Sounds:
+<ul>
+<li>Fizz</li>
+<li>Blam</li>
+<li>Baroom</li>
+<li>Bwoom</li>
+<li>Badaboom</li>
+</ul>
