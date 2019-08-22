@@ -6,7 +6,7 @@ The ships are:
 <ul>
 <li>Minion (size 2)</li>
 <li>Karen (size 3)</li>
-<li>T-Spin (size 3)</li>
+<li>T-Spin (size 4)</li>
 <li>GalaꝄtica (size 6)</li>
 <li>O.K (size 8)</li>
 </ul>
