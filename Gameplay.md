@@ -39,5 +39,8 @@ SpaceCraft
   </tr>
 </table>
 
+<br>
+
+**Reference** _https://www.thesprucecrafts.com/the-basic-rules-of-battleship-411069#targetText=The%20basic%20rules%20remain%20the,and%20which%20ships%20they%20hit._
 
 
