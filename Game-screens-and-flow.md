@@ -1,6 +1,6 @@
 The game screens are:<br>
 <ul>
-<li>Splash Screen - </li>
+<li>Splash Screen </li>
 <li>Main Menu</li>
 <li>Settings Menu</li>
 <li>Gameplay screen</li>
