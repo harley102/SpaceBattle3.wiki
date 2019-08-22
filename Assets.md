@@ -11,7 +11,7 @@ The ships are:
 <li>O.K (size 8)</li>
 </ul>
 
-Corresponding Death Sounds:
+Corresponding Death/Vent Sounds:
 <ul>
 <li>Fizz</li>
 <li>Blam</li>
