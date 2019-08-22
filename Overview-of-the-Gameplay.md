@@ -5,10 +5,10 @@ A very short description of the story, target platform, visual style and audio s
 A long time ago, in a galaxy far far away
 
 **Platform** <br>
-Able to be played on both mobile and PC browsers.
+SpaceBattle3 should be able to be played on both mobile and PC browsers.
 
 **Visual Style** <br>
-2D Top-down, grid-based
+2D Top-down, grid-based, 2-player multiplayer game
 
 **Audio Style** <br>
 8-bit futuristic retro style.
