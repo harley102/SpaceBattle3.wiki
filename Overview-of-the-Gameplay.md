@@ -11,3 +11,4 @@ Able to be played on both mobile and PC browsers.
 2D Top-down, grid-based
 
 **Audio Style** <br>
+8-bit futuristic retro style.
