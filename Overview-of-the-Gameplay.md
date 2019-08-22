@@ -1,4 +1,4 @@
-Welcome to the SpaceBattle3 wiki! <br>
+# Overview of the Gameplay
 
 **Story** <br>
 The purple and green have been at war for millennia. Over time, the conflict between them has increased dramatically.  As the general of the commanding fleet, you must position your remaining ships tactically for the battle of the wits against your enemies.
