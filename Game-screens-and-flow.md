@@ -1,8 +1,9 @@
-Show  the  basic  screens  of  the  game  and  how  a  player  can  
-get between each. 
-For example, show the intro/splash screen, main menu, options, in-
-game, high-
-score, closing credits, etc.
-
-Game screens:<br>
-k
+The game screens:<br>
+<ul>
+<li>Splash Screen</li>
+<li>Main Menu</li>
+<li>Settings Menu</li>
+<li>Gameplay screen</li>
+<li>Game Over screen</li>
+<li>High Score screen</li>
+</ul>
