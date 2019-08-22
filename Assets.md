@@ -7,9 +7,9 @@ There are 5 ships in the game.
 
 The ships are:
 <ul>
-<li></li>
-<li></li>
-<li></li>
-<li></li>
-<li></li>
+<li>Minion</li>
+<li>Karen</li>
+<li>T-Spin</li>
+<li>GalaꝄtica</li>
+<li>O.K</li>
 </ul>
