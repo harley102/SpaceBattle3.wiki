@@ -3,3 +3,6 @@ get between each.
 For example, show the intro/splash screen, main menu, options, in-
 game, high-
 score, closing credits, etc.
+
+Game screens:<br>
+k
