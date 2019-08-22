@@ -1,6 +1,3 @@
-Describe the mechanic or rules of the game. For example, what is the result of 
-a player move, what is a legal move, and so on.
-
 Rules of the game<br>
 
 SpaceBattle3 invloves two player taking turns firing lasers at each other, in order to take down enemy spacecraft. <br><br>
@@ -14,7 +11,13 @@ If a players ship is hit the cell it is hit is marked as hit. When an entire Spa
 
 When a player destroys all enemy spacecraft is when the game is considered over.<br><br>
 
-Ship 
+SpaceCraft
+<table>
+  <tr>
+    <th>SpaceCraft</th>
+    <th> No. </th>
+  </tr>
+</table>
 
 
 
