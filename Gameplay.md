@@ -1,4 +1,4 @@
-Rules of the game<br>
+**Rules of the game**<br>
 
 SpaceBattle3 invloves two player taking turns firing lasers at each other, in order to take down enemy spacecraft. <br><br>
 
