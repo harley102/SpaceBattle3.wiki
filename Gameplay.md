@@ -4,7 +4,7 @@ SpaceBattle3 invloves two player taking turns firing lasers at each other, in or
 
 The game is set on a 15 by 15 grid. The Horizontal column in labled from A-O, and the Verticle column is numbered from 1-15.<br>
 
-Before the game can start each player needs to create a battle formation. This is done by aranging the ships in the grid. the ships can be arranged in any position or 90° rotation, as long as the ships do not stack on top of each other.<br>
+Before the game can start each player needs to create a battle formation. This is done by aranging the ships in the grid. the ships can be arranged in any position or 90° rotation, as long as the ships are not positioned on top of each other.<br>
 
 On each players turn, they select one cell to shoot their laser at that cell. If an enemy Spacecraft is loacated in that cell that shot is a hit and the cell would be maked as hit(marked with a red pin). if there is not an enemy ship at the location it would be considered a miss and the cell would be marked a miss(marked with a white pin). <br>
 If a players ship is hit the cell it is hit is marked as hit. When an entire Spacecraft is hit the spacecraft is destroyed and is anounced to both player. <br>
