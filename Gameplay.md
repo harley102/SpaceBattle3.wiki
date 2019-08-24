@@ -41,6 +41,6 @@ SpaceCraft
 
 <br>
 
-**Reference** _<a href="https://www.thesprucecrafts.com/the-basic-rules-of-battleship-411069#targetText=The%20basic%20rules%20remain%20the,and%20which%20ships%20they%20hit">The Spruce Craft - The basic rules of battleship</a>_
+**Reference** _<a href="https://www.thesprucecrafts.com/the-basic-rules-of-battleship-411069#targetText=The%20basic%20rules%20remain%20the,and%20which%20ships%20they%20hit">Seth Brown 2019,_How to Play Battleship Board Game_, The Spruce Crafts, viewed 22 August 2019, &lt;https://www.thesprucecrafts.com/the-basic-rules-of-battleship-411069#targetText=The%20basic%20rules%20remain%20the,and%20which%20ships%20they%20hit&gt;</a>_
 
 
