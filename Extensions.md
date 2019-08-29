@@ -3,6 +3,7 @@ New Features:
 <li>Implement custom graphics</li>
 <li>Change sound effects</li>
 <li>Change game logic to reflect the wiki</li>
+<li>Increase the grid size</li>
 </ul>
 
 Changes:
