@@ -9,6 +9,7 @@ New Features:
 Changes:
 <ul>
 <li>Don't allow multiple moves in a single turn</li>
-<li>Add our custom ships to the game</li>
+<li>Add our custom ships from the wiki to the game</li>
 <li>Add animations that specify "your turn" and "opponent's turn"</li>
+<li>Change splash screen, game screen to look more visually appealing</li>
 </ul>
