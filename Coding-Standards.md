@@ -1,4 +1,5 @@
 C# coding standards:</br>
 
 Commenting conventions</br>
-* Comment on a new line using //
+* Comments should be on a new line.
+* Should start with a capital letter
