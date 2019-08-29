@@ -1,1 +1,1 @@
-UtilityFunctions.vb - Defines cursor, defines field area for placing ships, animations
+UtilityFunctions.vb - Defines cursor, defines field area for placing ships, animations, draws grid
