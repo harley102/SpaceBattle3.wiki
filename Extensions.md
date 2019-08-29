@@ -1,0 +1,11 @@
+New Features:
+<ul>
+<li>Implement custom graphics</li>
+<li>Change sound effects</li>
+<li>Change game logic to reflect the wiki</li>
+</ul>
+
+Changes:
+<ul>
+<li>Don't allow multiple moves in a single turn</li>
+</ul>
