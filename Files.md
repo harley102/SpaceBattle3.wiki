@@ -16,4 +16,6 @@ AIMediumPlayer.vb - Inherits from AIPlayer, contains simplified AIStates enum, c
 AIOption.vb - an enum of difficulty levels
 AIPlayer.vb - Inherits from the player class, contains functions that allow it to target and take shots at tiles,
 AttackResult.vb - gives the result after an attack<br/>
-BattleShipsGame.vb - 
+BattleShipsGame.vb - Adds the two players into the game and make sure both players are deployed before starting the game, it allows players to shoot and swap turns, it also checks if players are destroyed<br/>
+Direction.vb - an enum containing directions<br/>
+ISeaGrid.vb - defines the readonly interface of the grid, allows each player to see their opponents grid<br/>
