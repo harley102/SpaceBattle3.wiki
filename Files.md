@@ -1,5 +1,14 @@
+DeploymentController.vb - Handles Players inputs during the deployment of the Game, Draws the screen during the deployment stage<br/>
+DiscoveryController.vb - Controls inputs during the battle phase of the game, handles attack, draws attack<br/>
+EndingGameController.vb - Handles end of the game, draws the screen at the end of the game<br/>
+GameController.vb - Controls the game and displays current game state, contains player objects, initiates start game, defines end game, defines hit and miss animations, defines attack sequence, draws screen based off game state<br/>
+GameLogic.vb - contains the main function and contains the main loop<br/>
 GameResources.vb - Loading graphics, fonts and sounds<br />
 GameState.vb - Enum of gamestates, and handles the states<br />
 HighScoreController.vb - Handles loading and saving high-scores, affects positioning<br />
 MenuController.vb - Controls menu data, positioning and drawing of the menu<br />
 UtilityFunctions.vb - Defines cursor, defines field area for placing ships, animations, draws grid<br />
+<br/>
+**Model**<br/>
+<br/>
+
