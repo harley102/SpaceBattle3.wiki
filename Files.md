@@ -13,8 +13,8 @@ UtilityFunctions.vb - Defines cursor, defines field area for placing ships, anim
 <br/>
 AIHardPlayer.vb - Inherits from AIPlayer, contains target class, contains AIStates enum, contains functions that allow the Ai to target coorodinates<br/>
 AIMediumPlayer.vb - Inherits from AIPlayer, contains simplified AIStates enum, contains functions that allow it to target and take shots<br/>
-AIOption.vb - an enum of difficulty levels
-AIPlayer.vb - Inherits from the player class, contains functions that allow it to target and take shots at tiles,
+AIOption.vb - an enum of difficulty levels<br/>
+AIPlayer.vb - Inherits from the player class, contains functions that allow it to target and take shots at tiles<br/>
 AttackResult.vb - gives the result after an attack<br/>
 BattleShipsGame.vb - Adds the two players into the game and make sure both players are deployed before starting the game, it allows players to shoot and swap turns, it also checks if players are destroyed<br/>
 Direction.vb - an enum containing directions<br/>
