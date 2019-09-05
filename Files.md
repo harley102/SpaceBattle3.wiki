@@ -19,3 +19,11 @@ AttackResult.vb - gives the result after an attack<br/>
 BattleShipsGame.vb - Adds the two players into the game and make sure both players are deployed before starting the game, it allows players to shoot and swap turns, it also checks if players are destroyed<br/>
 Direction.vb - an enum containing directions<br/>
 ISeaGrid.vb - defines the readonly interface of the grid, allows each player to see their opponents grid<br/>
+Player.vb - Handles the player class, an interface for all information relevant to the player instance<br />
+ResultOfAttack.vb - Enum for damage states of ships<br />
+SeaGrid.vb - Handles properties of the game grid, and allows adding ships<br />
+SeaGridAdapter.vb - Responsible for hiding ships between players, ship visibility <br />
+Ship.vb - Ship class, has all ship properties and facilitates interfacing with ship. <br />
+ShipName.vb - Enum of all the ship names and their id's <br />
+Tile.vb - All information about a tile instance, whether it has been shot, whether it is a ship<br />
+TileView.vb - Interface for tiles, with the visible values<br />
