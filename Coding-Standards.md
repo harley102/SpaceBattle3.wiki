@@ -1,4 +1,4 @@
-Group members need to adhere to general C# syntax, as well as:</br>
+Group members need to adhere to Allman coding standard.</br>
 
 Commenting conventions:</br>
 * Comments should be on a new line.
